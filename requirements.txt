@@ -1,2 +1,4 @@
 apscheduler
 openCV-python
+python-dotenv
+requests
